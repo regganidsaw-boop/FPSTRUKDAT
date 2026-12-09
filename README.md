@@ -17,17 +17,15 @@ Aplikasi web interaktif untuk mencari rute antar gedung di kampus ITS Sukolilo, 
 
 ## Screenshot dan Demo
 
-> Screenshot dan video demo menyusul.
-
 | Tampilan | Gambar |
 |---|---|
-| Halaman utama | _menyusul_ |
-| Hasil rute mode Urut | _menyusul_ |
-| Hasil rute mode Greedy | _menyusul_ |
-| Animasi BFS / DFS dan tampilan Tree | _menyusul_ |
-| Tampilan di layar HP | _menyusul_ |
+| Halaman utama | _nanti_ |
+| Hasil rute mode Urut | _nanti_ |
+| Hasil rute mode Greedy | _nanti_ |
+| Animasi BFS / DFS dan tampilan Tree | _nanti_ |
+| Tampilan di layar HP | _nanti_ |
 
-Video demo: _menyusul_
+Video demo: sek nanti
 
 ## Fitur
 
@@ -135,10 +133,10 @@ Fungsi: `ruteGreedy`. Sebagai pembanding, mode **Urut** (`ruteSesuaiUrutan`) men
 .
 ├── index.html        # Kerangka halaman dan panel kontrol
 ├── css/
-│   └── style.css     # Tema dark mode, palet warna, dan tata letak
+│   └── style.css     # Base dan pengelompokan aset
 └── js/
     ├── data.js       # Daftar lokasi (node) dan jalan penghubung (edge)
-    ├── algoritma.js  # Logika murni (tanpa DOM/Leaflet): Haversine, graph, Dijkstra, Greedy, BFS, DFS, Tree
+    ├── algoritma.js  # Logika dari web: Haversine, graph, Dijkstra, Greedy, BFS, DFS, Tree
     └── app.js        # Peta Leaflet, marker, interaksi, dan animasi
 ```
 
