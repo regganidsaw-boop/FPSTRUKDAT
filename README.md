@@ -15,17 +15,10 @@ Aplikasi web interaktif untuk mencari rute antar gedung di kampus ITS Sukolilo, 
 - [Palet Warna](#palet-warna)
 - [Teknologi](#teknologi)
 
-## Screenshot dan Demo
+## Dokumentasi
 
-| Tampilan | Gambar |
-|---|---|
-| Halaman utama | _nanti_ |
-| Hasil rute mode Urut | _nanti_ |
-| Hasil rute mode Greedy | _nanti_ |
-| Animasi BFS / DFS dan tampilan Tree | _nanti_ |
-| Tampilan di layar HP | _nanti_ |
-
-Video demo: sek nanti
+Link: 
+https://drive.google.com/drive/folders/1pvj9NSruwJrzptDIh9mZJ3D6PMXKyYxY?usp=sharing
 
 ## Fitur
 
