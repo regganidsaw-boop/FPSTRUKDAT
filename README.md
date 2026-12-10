@@ -135,13 +135,6 @@ Fungsi: `ruteGreedy`. Sebagai pembanding, mode **Urut** (`ruteSesuaiUrutan`) men
 
 Urutan pemuatan script di `index.html` harus tetap: Leaflet, `data.js`, `algoritma.js`, lalu `app.js`.
 
-## Mengubah Data
-
-- **Menambah atau memindahkan lokasi**: edit `daftarLokasi` di `js/data.js` (`id`, `nama`, `lat`, `lng`).
-- **Menambah atau mengubah jalan**: edit `daftarJalan` di `js/data.js`, berupa pasangan `id` lokasi.
-- **Mengganti warna ruas rute**: edit array `warnaRuas` di `js/app.js`.
-- **Mengganti warna tema**: edit variabel di bagian `:root` pada `css/style.css`.
-
 ## Palet Warna
 
 | Warna | Kode | Dipakai untuk |
